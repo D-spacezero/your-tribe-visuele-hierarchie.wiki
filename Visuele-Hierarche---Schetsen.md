@@ -1,6 +1,6 @@
 We starten de dag met een sessie voer Visuele Hierarchie en de basic vormgeef aspecten.
 
-Op basis hiervan zijn zijn we overgegaan tot het schetsen. Ieder heeft minimaal 8 schetsen gemaakt met daarin een voorbeeld van hun nieuwe visit kaartje. Hierin als doel de nieuw geleerde elementen toe te passen en te experimenteren met de layout. [https://github.com/D-spacezero/your-tribe-css-basics/wiki/CCS-SELECTOREN-EN-PROPERTIES](KLIK HIER EN ZIE HOE HET VERDER GAAT)
+Op basis hiervan zijn zijn we overgegaan tot het schetsen. Ieder heeft minimaal 8 schetsen gemaakt met daarin een voorbeeld van hun nieuwe visit kaartje. Hierin als doel de nieuw geleerde elementen toe te passen en te experimenteren met de layout. [KLIK HIER EN ZIE HOE HET VERDER GAAT](https://github.com/D-spacezero/your-tribe-css-basics/wiki/CCS-SELECTOREN-EN-PROPERTIES)
 
 
 ![Schetsen-1](https://user-images.githubusercontent.com/112856412/189332607-20e1dc9f-a170-46af-92e8-de7146351a8b.jpg)
